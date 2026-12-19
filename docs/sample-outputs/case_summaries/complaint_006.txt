@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Sneha Kapoor reported inappropriate behavior by a support representative during a Customer Support Service interaction.
+
+Key Issue:
+Inappropriate behavior by a support representative as reported by the customer.
+
+Actions Taken:
+The interaction has been referred to the customer experience manager for review. Call recording is available as supporting documentation.
+
+Current Status:
+Escalated
+
+Recommended Next Action:
+Conduct a thorough investigation of the reported behavior using the call recording and customer experience manager's review. Follow up with the customer and take corrective actions as necessary.

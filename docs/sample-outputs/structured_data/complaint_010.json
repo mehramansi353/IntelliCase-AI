@@ -1,0 +1,13 @@
+{
+    "customer_name": "Pooja Jain",
+    "email": "pooja@example.com",
+    "phone_number": "0000000010",
+    "product_service": "Business Software",
+    "complaint_category": "Software / Technical",
+    "issue_description": "Customer was unable to activate the purchased software license.",
+    "resolution_provided": "The license was reissued and successful activation was confirmed by the customer.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "case_status": "Resolved"
+}

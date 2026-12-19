@@ -1,0 +1,15 @@
+Customer Name: Anjali Rao
+Product: Software Subscription
+
+Complaint:
+The customer cannot access the subscription
+after completing payment.
+
+Action Taken:
+The support team is investigating the issue.
+
+Escalation: Not required at present.
+Supporting Document: Not available.
+Case Status: Open
+
+Customer email and phone were not provided.

@@ -1,0 +1,13 @@
+{
+    "customer_name": "Anjali Rao",
+    "email": null,
+    "phone_number": null,
+    "product_service": "Software Subscription",
+    "complaint_category": "Account Access",
+    "issue_description": "Customer cannot access the subscription after completing payment.",
+    "resolution_provided": null,
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "case_status": "Open"
+}

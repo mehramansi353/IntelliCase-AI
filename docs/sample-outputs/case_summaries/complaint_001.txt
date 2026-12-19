@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Rahul Sharma reported frequent internet disconnections over the past five days affecting broadband service.
+
+Key Issue:
+Frequent internet disconnections for the past five days.
+
+Actions Taken:
+The router was restarted remotely; however, the issue persists. The case has been escalated to the network engineering team.
+
+Current Status:
+Escalated
+
+Recommended Next Action:
+Network engineering team should investigate the connectivity issue to identify and resolve the root cause.

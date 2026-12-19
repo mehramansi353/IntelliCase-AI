@@ -1,0 +1,13 @@
+{
+    "customer_name": "Amit Gupta",
+    "email": "amit@example.com",
+    "phone_number": "0000000003",
+    "product_service": "Online Electronics Order",
+    "complaint_category": "Delivery",
+    "issue_description": "The laptop ordered by the customer has not been delivered by the promised date.",
+    "resolution_provided": "The logistics team has been contacted. Delivery confirmation is awaited.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "case_status": "Open"
+}

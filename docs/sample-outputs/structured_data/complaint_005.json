@@ -1,0 +1,13 @@
+{
+    "customer_name": "Karan Mehta",
+    "email": "karan@example.com",
+    "phone_number": "0000000005",
+    "product_service": "Online Shopping Service",
+    "complaint_category": "Refund",
+    "issue_description": "Customer has not received the refund for a cancelled order.",
+    "resolution_provided": null,
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "case_status": "Pending"
+}

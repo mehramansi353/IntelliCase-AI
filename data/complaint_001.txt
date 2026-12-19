@@ -1,0 +1,18 @@
+Customer Name: Rahul Sharma
+Email: rahul@example.com
+Phone: 0000000001
+Product: Broadband Internet Service
+
+Complaint:
+Frequent internet disconnections for the past
+five days.
+
+Action Taken:
+The router was restarted remotely, but the
+issue remains unresolved.
+
+Escalation:
+Forwarded to the network engineering team.
+
+Supporting Document: Not available.
+Case Status: Escalated

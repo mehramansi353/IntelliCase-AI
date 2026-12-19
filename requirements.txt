@@ -1,0 +1,38 @@
+# ==========================================
+# IntelliCase AI - IIT Patna Capstone Project
+# Python Version: 3.12
+# ==========================================
+
+# LangChain and LLM Integration
+langchain
+langchain-core
+langchain-openai
+langchain-google-genai
+
+# Structured Output and Data Validation
+pydantic
+email-validator
+
+# Environment Configuration
+python-dotenv
+
+# Document Processing
+pypdf
+python-docx
+
+# Data Processing and Reporting
+pandas
+
+# User Interface
+streamlit
+plotly
+
+# Sample PDF Document Generation
+reportlab
+
+# Retry and Resilience
+tenacity
+
+# Automated Testing
+pytest
+pytest-cov

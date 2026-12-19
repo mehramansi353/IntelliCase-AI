@@ -1,0 +1,13 @@
+{
+    "customer_name": "Rohan Das",
+    "email": "rohan@example.com",
+    "phone_number": "0000000009",
+    "product_service": "Premium Membership",
+    "complaint_category": "General Inquiry",
+    "issue_description": "Customer requested information about the benefits of upgrading to a premium plan.",
+    "resolution_provided": "Membership details were provided.",
+    "is_complaint": false,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "case_status": "Closed"
+}

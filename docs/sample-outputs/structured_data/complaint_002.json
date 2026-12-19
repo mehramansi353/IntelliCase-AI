@@ -1,0 +1,13 @@
+{
+    "customer_name": "Priya Verma",
+    "email": "priya@example.com",
+    "phone_number": "0000000002",
+    "product_service": "Mobile Postpaid Service",
+    "complaint_category": "Billing",
+    "issue_description": "Customer was incorrectly charged twice for the monthly subscription.",
+    "resolution_provided": "The duplicate charge was reversed and the corrected invoice was issued.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "case_status": "Resolved"
+}

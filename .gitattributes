@@ -1,0 +1,17 @@
+# ==========================================
+# IntelliCase AI - Git File Attributes
+# ==========================================
+
+# Binary documents
+*.pdf binary
+*.docx binary
+
+# Binary images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+
+# Binary archives
+*.zip binary

@@ -1,0 +1,13 @@
+{
+    "customer_name": "Sneha Kapoor",
+    "email": "sneha@example.com",
+    "phone_number": "0000000006",
+    "product_service": "Customer Support Service",
+    "complaint_category": "Customer Service",
+    "issue_description": "Customer reported inappropriate behavior by a support representative.",
+    "resolution_provided": "Interaction referred to the customer experience manager for review.",
+    "is_complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": true,
+    "case_status": "Escalated"
+}

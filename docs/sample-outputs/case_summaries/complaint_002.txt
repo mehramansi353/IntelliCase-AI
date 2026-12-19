@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Priya Verma reported a billing issue with the Mobile Postpaid Service involving duplicate monthly subscription charges.
+
+Key Issue:
+Incorrect double charge for the monthly subscription.
+
+Actions Taken:
+The duplicate charge was reversed and a corrected invoice was issued.
+
+Current Status:
+Resolved
+
+Recommended Next Action:
+No further action required as the issue has been resolved and escalation was not necessary.

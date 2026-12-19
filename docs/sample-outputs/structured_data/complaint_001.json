@@ -1,0 +1,13 @@
+{
+    "customer_name": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "phone_number": "0000000001",
+    "product_service": "Broadband Internet Service",
+    "complaint_category": "Connectivity",
+    "issue_description": "Frequent internet disconnections for the past five days.",
+    "resolution_provided": "The router was restarted remotely, but the issue remains unresolved.",
+    "is_complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": false,
+    "case_status": "Escalated"
+}

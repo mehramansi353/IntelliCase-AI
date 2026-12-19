@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Pooja Jain reported an issue with activating a purchased Business Software license.
+
+Key Issue:
+Customer was unable to activate the purchased software license.
+
+Actions Taken:
+The license was reissued and successful activation was confirmed by the customer.
+
+Current Status:
+Resolved
+
+Recommended Next Action:
+No further action required as the issue has been resolved and activation confirmed.

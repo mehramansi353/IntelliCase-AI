@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Amit Gupta reported non-delivery of an ordered laptop by the promised date.
+
+Key Issue:
+Laptop delivery delay beyond the promised date.
+
+Actions Taken:
+Logistics team has been contacted; delivery confirmation is awaited.
+
+Current Status:
+Open
+
+Recommended Next Action:
+Monitor delivery status and follow up with logistics team to obtain delivery confirmation. Escalate if delay persists beyond acceptable timeframe.

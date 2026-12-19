@@ -1,0 +1,13 @@
+{
+    "customer_name": "Neha Singh",
+    "email": "neha@example.com",
+    "phone_number": "0000000004",
+    "product_service": "Home Appliance",
+    "complaint_category": "Product Quality",
+    "issue_description": "Customer received a damaged microwave.",
+    "resolution_provided": "A replacement request has been registered.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "case_status": "Open"
+}

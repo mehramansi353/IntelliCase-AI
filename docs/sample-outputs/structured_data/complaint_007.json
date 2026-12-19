@@ -1,0 +1,13 @@
+{
+    "customer_name": "Vikram Malhotra",
+    "email": "vikram@example.com",
+    "phone_number": "0000000007",
+    "product_service": "Digital Payment Service",
+    "complaint_category": "Fraud",
+    "issue_description": "Customer reported an unauthorized transaction of INR 8500.",
+    "resolution_provided": "Payment account temporarily restricted and fraud team notified.",
+    "is_complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": true,
+    "case_status": "Escalated"
+}

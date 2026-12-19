@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Vikram Malhotra reported an unauthorized transaction of INR 8500 on the Digital Payment Service.
+
+Key Issue:
+Unauthorized transaction of INR 8500 reported by the customer.
+
+Actions Taken:
+The payment account has been temporarily restricted and the fraud team has been notified.
+
+Current Status:
+Escalated
+
+Recommended Next Action:
+Proceed with fraud investigation and follow-up with the customer upon findings. Maintain escalation until resolution is confirmed.

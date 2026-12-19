@@ -1,0 +1,16 @@
+Customer Name: Karan Mehta
+Email: karan@example.com
+Phone: 0000000005
+Product: Online Shopping Service
+
+Complaint:
+The customer has not received the refund
+for a cancelled order.
+
+Action Taken:
+The refund request is being reviewed by
+the finance team.
+
+Escalation: Not required at present.
+Supporting Document: Cancellation receipt available.
+Case Status: Pending

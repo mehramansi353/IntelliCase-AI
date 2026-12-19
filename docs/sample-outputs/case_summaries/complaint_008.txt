@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Anjali Rao reports inability to access her software subscription despite completing payment.
+
+Key Issue:
+Customer cannot access the subscription after payment completion.
+
+Actions Taken:
+Support team has initiated an investigation into the access issue.
+
+Current Status:
+Open
+
+Recommended Next Action:
+Continue investigation to identify and resolve the access problem. Provide updates to the customer once findings are available.

@@ -1,0 +1,17 @@
+MANAGEMENT CASE SUMMARY
+=======================
+
+Case Overview:
+Customer Karan Mehta reported not receiving a refund for a cancelled order placed through the Online Shopping Service.
+
+Key Issue:
+Customer has not received the refund for a cancelled order.
+
+Actions Taken:
+The refund request is currently under review by the finance team.
+
+Current Status:
+Pending
+
+Recommended Next Action:
+Continue monitoring the refund review process and update the customer once the finance team completes their assessment. Escalation is not required at this stage.
