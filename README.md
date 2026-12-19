@@ -17,6 +17,153 @@
 
 ---
 
+## 🚀 Quick Start – Run IntelliCase AI
+
+> **For Evaluators:** Follow the steps below to launch the
+> interactive IntelliCase AI application locally.
+> No external database or cloud deployment is required.
+
+### Prerequisites
+
+- Python 3.12
+- Git
+- A valid OpenAI or Google Gemini API key
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mehramansi353/IntelliCase-AI.git
+cd IntelliCase-AI
+```
+
+### 2. Create and Activate a Virtual Environment
+
+```powershell
+python -m venv myenv
+.\myenv\Scripts\Activate.ps1
+```
+
+For Linux or macOS:
+
+```bash
+python -m venv myenv
+source myenv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+```bash
+python -m pip install -r requirements-lock.txt
+```
+
+### 4. Configure API Credentials
+
+Create a local `.env` file using the provided `.env.example`.
+
+# For OpenAI (recommended)
+OPENAI_API_KEY=your_openai_api_key
+
+# For Google Gemini (alternative)
+GOOGLE_API_KEY=your_google_api_key
+
+Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Linux or macOS:
+
+```bash
+cp .env.example .env
+```
+
+Open `.env` and configure the API key for your preferred
+LLM provider.
+
+OpenAI is the default and recommended provider for evaluation.
+
+### 5. Launch the Interactive Dashboard
+
+```bash
+streamlit run app.py
+```
+
+The application will normally open automatically in your browser at:
+
+**http://localhost:8501**
+
+### 6. Evaluate the Application
+
+For the recommended demonstration:
+
+1. Select **OpenAI** as the LLM provider.
+2. Select **Parallel** as the execution mode.
+3. Choose **Sample Dataset** as the document source.
+4. Enable **Select all documents**.
+5. Click **Process Customer Cases**.
+6. Explore the processing results and business analytics.
+7. Review individual cases using the Case Explorer.
+8. Download the consolidated CSV report and ZIP package.
+
+### Expected Sample Dataset Results
+
+Based on a successful reference execution:
+
+| Metric | Expected Result |
+|---|---:|
+| Input Documents | 10 |
+| Completed Cases | 10 |
+| Customer Complaints | 9 |
+| General Inquiries | 1 |
+| Structured JSON Files | 10 |
+| Customer Email Drafts | 9 |
+| Management Summaries | 10 |
+| Consolidated CSV Reports | 1 |
+| Total Generated Files | 30 |
+
+Actual processing times and AI-generated wording may vary
+depending on the selected LLM provider and API availability.
+
+### Application Preview
+
+![IntelliCase AI Dashboard](docs/screenshots/01-dashboard-home.png)
+
+![IntelliCase AI Processing Results](docs/screenshots/03-processing-results.png)
+
+### Alternative – Command Line Execution
+
+```bash
+python main.py --provider openai --mode parallel
+```
+
+Generated results will be available in the `output/` directory.
+
+### Evaluation Without API Credentials
+
+If API credentials are unavailable, evaluators can still review
+the actual results from a previously completed execution:
+
+- [Sample Input Documents](data/)
+- [Generated Sample Outputs](docs/sample-outputs/)
+- [Consolidated CSV Report](docs/sample-outputs/final_report.csv)
+- [Application Screenshots](docs/screenshots/)
+- [System Architecture](docs/architecture.md)
+- [Workflow Design](docs/workflow.md)
+- [Technical Design Decisions](docs/technical-design.md)
+
+### Run Automated Tests
+
+```bash
+python -m pytest tests/ -v
+```
+
+---
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
