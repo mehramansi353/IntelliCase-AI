@@ -17,19 +17,16 @@
 
 ---
 
-## 🎥 Project Demonstration
+## 🎥 Project Demonstration and Presentation
 
-Watch the complete IntelliCase AI capstone demonstration,
-covering:
+Explore the complete IntelliCase AI capstone demonstration
+and supporting project presentation.
 
-- Business problem and proposed solution
-- System architecture and AI workflow
-- Live application walkthrough
-- Business analytics and case exploration
-- AI-generated outputs
-- Testing and engineering quality
-
-[▶ Watch IntelliCase AI – Capstone Demo](https://drive.google.com/file/d/1geL3t1i9wJmHQtC7lzhkObYXTXvVkfuI/view?usp=sharing)
+| Deliverable | Access |
+|---|---|
+| 🎬 Application Demonstration Video | [Watch Demo](https://drive.google.com/file/d/1geL3t1i9wJmHQtC7lzhkObYXTXvVkfuI/view?usp=sharing) |
+| 📊 Capstone Presentation | [View Presentation](https://docs.google.com/presentation/d/1XLjAVVSmGLxbJvdpmVqx8dbeg-CVUIFV/edit?usp=sharing&ouid=116079780674648013423&rtpof=true&sd=true) |
+| 📁 Complete Submission Package | [View Files](https://drive.google.com/drive/folders/1CwZP8YP0-NFVss-oAxmYRb6BTRmFqNUS?usp=sharing) |
 
 ---
 
